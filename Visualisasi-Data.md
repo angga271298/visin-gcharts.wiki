@@ -1,4 +1,4 @@
-# masjkdhkja
+# Visualisasi Data Dengan Bermacam - macam Diagram
 
 1. Mempersiapkan Bahan :
 * Install CI, UIkit, dan Google Charts.
