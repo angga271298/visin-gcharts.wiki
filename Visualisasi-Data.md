@@ -1,4 +1,8 @@
 # Visualisasi Data dengan Berbagai Jenis Diagram
+_Tugas : Ujian Tengah Semester _
+**Nama  : Angga Rifzki Nugraha**
+**NIM   : 1700016005**
+**Kelas : Visualisasi Informasi**
 
 1. Mempersiapkan Bahan :
 * Install CI, UIkit, dan Google Charts.
