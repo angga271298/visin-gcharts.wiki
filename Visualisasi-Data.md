@@ -1,3 +1,5 @@
+# masjkdhkja
+
 1. Mempersiapkan Bahan :
 * Install CI, UIkit, dan Google Charts.
 * Aplikasi untuk edior kode seperti Visual Studio Code
