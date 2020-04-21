@@ -33,6 +33,12 @@ _Merupakan Tugas Ujian Tengah Semester_
 
 ![3](https://user-images.githubusercontent.com/44694326/79764519-ac06c000-834f-11ea-9dc9-17fd8491cfdd.PNG)
 
+* Panggil vendor UIkits dengan mengisi visin-gcharts/application/view/visin.php
+> **Ket :** Buat file visin.php pada folder view
+
+`<head>
+<link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css"></head>`
+
 ### Ketiga : Mempersiapkan Data yang akan dieksekusi
 > _Disini kita menggunakan data JSON sebagai pengganti database_
 * Anda bisa mendapatkan data dari repositori [GITHUB](https://github.com/faridsurya/dataset)
@@ -48,6 +54,8 @@ Dari data sales :
 ### Pertama : Menvisualisasikan Data Penjualan Berdasarkan Region (Wilayah)
 
 ![5](https://user-images.githubusercontent.com/44694326/79771165-9cd84000-8358-11ea-9a5a-ecb6e3306b25.PNG) 
+
+* 
 
 
 
